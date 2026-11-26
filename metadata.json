@@ -1,0 +1,6 @@
+{
+  "name": "ScholarFind - Scholarship Eligibility Finder",
+  "description": "Find scholarships you are eligible for based on academic, financial, demographic, and personal profile with live API verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
